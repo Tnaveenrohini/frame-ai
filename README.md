@@ -1,4 +1,4 @@
-# Frame AI v0.3
+# Frame AI v0.4
 
 A mobile-responsive creative studio prototype with image and experimental video generation integration. No paid API required by the code. GPU access and model downloads are separate requirements.
 
@@ -27,3 +27,6 @@ Upload `frame-ai-colab.ipynb` (image) or `frame-ai-video-colab.ipynb` (video) to
 ## Run in Colab
 - [Image notebook](https://colab.research.google.com/github/Tnaveenrohini/frame-ai/blob/main/frame-ai-colab.ipynb)
 - [Video notebook](https://colab.research.google.com/github/Tnaveenrohini/frame-ai/blob/main/frame-ai-video-colab.ipynb)
+
+## v0.4 Online AI
+Image Studio and Video Studio now offer opt-in embeds of the official FLUX.1 Schnell and LTX-2.5 Hugging Face Spaces, with direct provider and Colab fallback links. These are third-party tools, not a dedicated Frame AI server. Login, quota, uptime, provider policies and generation limits apply. Prompts and uploaded images entered into these tools are sent to the provider; generated outputs are not automatically imported. No paid API or billing is configured. The original v0.3 private Python backend remains experimental and has not been GPU-tested. The embeds have not been tested end to end.
